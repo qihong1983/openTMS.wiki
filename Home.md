@@ -1,1 +1,1 @@
-[![asciicast](https://asciinema.org/a/ezp86t9jxa73eywoj5s6swp89)](https://asciinema.org/a/ezp86t9jxa73eywoj5s6swp89)
+[![asciicast](https://asciinema.org/a/6iz5524f7wr3a9go1nx560pdt.png)](https://asciinema.org/a/6iz5524f7wr3a9go1nx560pdt)
